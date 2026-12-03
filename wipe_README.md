@@ -1,5 +1,18 @@
 # PowerShell — Clear Terminal History
 
+For Linux:
+history -c
+history -w
+unset HISTFILE
+clear
+
+sudo apt install git
+git --version
+
+
+
+
+
 ## 1. Wipe function
 
 Run in PowerShell:
@@ -90,3 +103,6 @@ Set-PSReadLineOption -HistorySaveStyle SaveIncrementally
 ```
 
 Note: `wipe` clears PowerShell command history, not system audit logs or other applications' logs.
+
+
+
